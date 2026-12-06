@@ -4,8 +4,6 @@
 
 Desenvolvo aplicações web completas, usando principalmente React, Next JS, Express JS, C# e bancos de dados PostgreSQL
 
----
-
 ## Atualmente...
 
 - Cursando Ciência da Computação na UFC, com previsão de formação para Dezembro de 2027
