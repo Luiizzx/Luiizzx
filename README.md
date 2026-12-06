@@ -2,7 +2,7 @@
 
 **Desenvolvedor FullStack** | Estudante de Ciência da Computação na **UFC**
 
-Desenvolvo aplicações web com foco em UI de qualidade e boa experiência de usuário.
+Desenvolvo aplicações web completas, usando principalmente React, Next JS, Express JS, C# e bancos de dados PostgreSQL
 
 ---
 
@@ -11,7 +11,7 @@ Desenvolvo aplicações web com foco em UI de qualidade e boa experiência de us
 - Cursando Ciência da Computação na UFC, com previsão de formação para Dezembro de 2027
 - Trabalhando em projetos de Desenvolvimento Web como Freelancer
   
-## Tecnologias, linguagens, bibliotecas...
+## Linguagens, bibliotecas e ferramentas
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -26,13 +26,13 @@ Desenvolvo aplicações web com foco em UI de qualidade e boa experiência de us
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## Projetos que mais valorizo
+## Projetos principais nos quais trabalhei
 
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **Sistemas LSBD** | Portal interno de controle de recursos do laboratório | React, .NET, Entity Framework Core, PostgreSQL |
 | **ClassSpace** | Gerenciamento de turmas: comunicação, atividades, frequência e desempenho | React, Tailwind, Express, Prisma |
-| **Univox** | Fórum universitário (desenvolvimento do frontend em equipe) | React, Tailwind, Python |
+| **Univox** | Fórum universitário (desenvolvido em equipe) | React, Tailwind, Python |
 
 ## Experiências como profissional
 
